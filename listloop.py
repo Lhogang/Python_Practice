@@ -1,9 +1,11 @@
-num = (1, 4, 9, 16, 25, 36, 49, 64, 81, 100)
+list = ["C", "D", "A", "A","B","B","A"] 
 
-a = 49
-index = 0
+list.sort()
+print(list)
+list.remove("A")
+print(list)
+list.remove("B")
+print(list)
+print(list[1:5])
 
-while index < len(num):
-    if (num[index] == a):
-        print ("found", index)
-    index += 1
+
